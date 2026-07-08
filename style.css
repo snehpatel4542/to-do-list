@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #76b852, #8dc26f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input field */
+.input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px 10px 0 0;
+  border: none;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+
+.input::placeholder {
+  color: #aaa;
+}
+
+/* List items */
+.list {
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  list-style-type: none;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  cursor: grab;
+}
+
+.list li.checked {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.list li div {
+  display: flex;
+  gap: 15px;
+}
+
+.list li i {
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.2s ease;
+}
+
+.list li i.fa-check-square {
+  color: #4caf50;
+}
+
+.list li.checked i.fa-check-square {
+  color: #999;
+}
+
+.list li i.fa-trash {
+  color: #f44336;
+}
+
+.list li i:hover {
+  transform: scale(1.2);
+}
+
+/* Clear button */
+.clear-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #f44336;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.clear-btn:hover {
+  background-color: #d32f2f;
+}
