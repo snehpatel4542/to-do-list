@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Palette Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="panel">
+      <div class="header">
+        <div class="brand">
+          <div class="logo">CP</div>
+          <div class="title">
+            <h1>Color Palette Generator</h1>
+            <p>Create beautiful color palettes — click a hex to copy</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label for="count" class="muted">Colors</label>
+          <input id="count" class="input" type="number" min="2" max="8" value="5" />
+          <button id="generate" class="btn generate">Generate</button>
+          <button id="randomizePartial" class="btn">Randomize Unlocked</button>
+        </div>
+      </div>
+
+      <div id="palette" class="palette"></div>
+      <footer>Tip: Click a hex code to copy. Click lock to keep a color.</footer>
+    </div>
+  </div>
+
+  <script src="style.js"></script>
+</body>
+</html>
